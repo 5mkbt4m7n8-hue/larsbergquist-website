@@ -38,3 +38,13 @@ Opplasting via «Test bilder lokalt» er kun forhåndsvisning på den aktuelle e
 - Test bildefilter, stor bildeviser og lokale testbilder.
 - Verifiser at `gallery.json` og bildefilene kan lastes fra den publiserte adressen.
 - Butikk og betaling er fortsatt kun demo.
+
+## v0.6 — eksporter eksisterende bilder uten passord
+
+I **Gallery Studio** kan du trykke **«Last ned publiseringspakke (.zip)»**. Dette lager en ZIP-fil med `gallery.json` og en `images/`-mappe av bildene som allerede ligger lokalt i nettleseren. Tittel, kategori og rekkefølge beholdes.
+
+Pakk ut ZIP-filen. Last opp `images/`-filene og `gallery.json` til repository-roten på GitHub, og commit. **OBS:** Hvis du allerede har publiserte bilder, erstatter den eksporterte `gallery.json` listen med de lokale bildene; slå sammen listene manuelt før publisering dersom du vil beholde begge. ZIP-filen publiseres ikke automatisk, og inneholder ingen GitHub-tilgangsnøkler.
+
+**Ingen passord eller GitHub-token i den offentlige nettsiden.** Direkte publisering fra nettsiden krever senere en sikker autentisert løsning. Bruk gjerne samme nettleser/enhet som du opprinnelig lastet bildene inn på.
+
+ZIP-filen inneholder bilder konvertert til JPEG (maks 2000 px på lengste side fra eksisterende lokal forhåndsvisning), ikke originalfiler i full oppløsning. Behold originalfilene for fine-art prints.
